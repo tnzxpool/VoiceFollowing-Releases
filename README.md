@@ -1,33 +1,63 @@
-# VoiceFollowing | Prove per musicisti
+# VoiceFollowing
 
-Scegli il pacchetto in base a cosa vuoi provare. Scarica i file indicati nella tabella. Gli archivi automatici *Source code* di GitHub contengono solo i documenti di questa pagina.
+**Bring your band into the rehearsal room.** Start with a song, turn down the part you want to play and keep the rest of the arrangement. On stage, follow the lyrics, see what comes next and reach the mixer without leaving the song.
 
-| Sistema | Pacchetto | Cosa provare |
+![VoiceFollowing LIVE showing the active lyric, the setlist and a six-channel rehearsal mix](docs/live.png)
+
+*The guide vocal is muted. Drums, bass, guitar, piano and the remaining instruments stay in the mix. The screen uses demo material.*
+
+## Downloads
+
+Choose **one** package for your computer. These are VoiceFollowing **1.1.0 RC2** preview builds. The checksums let you verify each archive before opening it.
+
+| Platform | Package | Archive | Checksum |
 | --- | --- | --- |
-| Windows x64 | [Studio + LIVE T9.6](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/win-v1.0.31-t9.6/VoiceFollowing-1.0.31-T9.6-Win-x64.zip) | Preascolto con cursore, separazione, mixer, click e leggio |
-| Mac Intel | [Studio 0.1.1 Intel](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/studio-mac-0.1.1/VoiceFollowing-Studio-0.1.1-x86_64.zip) | Anteprima tecnica di StemBatch e Demucs |
-| Mac Apple Silicon | [Studio 0.1.1 Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/studio-mac-0.1.1/VoiceFollowing-Studio-0.1.1-aarch64.zip) | Anteprima tecnica di StemBatch e Demucs |
-| Linux x64 | [Studio Ubuntu 24.04](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/studio-linux-0.1.0/VoiceFollowing-Studio-Linux-x64.tar.gz) | Importazione e divisione in sei tracce |
-| Windows x64 | [Esporta LIVE](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/Esporta-LIVE-0.3.0-Windows-x64.zip) | Trasferimento di brani e scalette al leggio |
-| macOS 13 o successivo, Intel e Apple Silicon | [LIVE universale](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-macOS-universal.zip) | Leggio, mixer, click e voce locale quando disponibile |
-| Linux con Chromium | [LIVE web](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-web-Linux.zip) | Riproduzione nel browser da una cartella locale |
-| Xcode su Mac Apple Silicon | [Simulatore iOS e iPadOS](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-iOS-Simulator.zip) | Solo per sviluppatori. Non installabile su iPhone o iPad fisici |
-| Mac e web | [Scaletta di esempio](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/Scaletta03-demo.zip) | Due brani di prova con suoni sintetici |
+| Windows x64 | Studio + LIVE | [Download 285.4 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip.sha256) |
+| Mac Intel | Studio | [Download 29.1 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip.sha256) |
+| Mac Apple Silicon | Studio | [Download 28.3 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip.sha256) |
+| Linux x86_64 | Studio | [Download 16.6 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz.sha256) |
 
-## Studio per Mac e Linux
+[All RC2 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/tag/v1.1.0-rc2) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Testers/releases)
 
-Estrai la cartella su disco locale scrivibile. Su macOS 13 o successivo apri **VoiceFollowing.command**. Studio cerca FFmpeg e ffprobe e propone un download verificato se mancano. I binari hanno firma locale e mancano di notarizzazione Apple. [Leggi le note e i limiti della prova su Mac](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/tag/studio-mac-0.1.1). Su Linux installa FFmpeg e ffprobe e avvia `bash VoiceFollowing.command`. Il programma apre un browser collegato al server locale. Seleziona **Demucs a sei tracce** per un tuo MP3. I modelli non sono inclusi. Leggi le condizioni dei pesi prima di confermare il download. Per chiudere il servizio premi Ctrl+C nel terminale dopo aver terminato le elaborazioni.
+The automatically generated GitHub source archives here contain documentation and pictures. Download the named application package above.
 
-Usa Windows per il ricalcolo, gli specialisti integrati e gli archivi Windows. Microfono e percorso PCM nativo non sono ancora integrati in queste anteprime Studio. Per il palco usa il lettore LIVE dedicato.
+## Your first rehearsal
 
-## Prima prova
+1. **Bring in a recording.** Choose an MP3 you have permission to use. Start with a short song. Review the model source, size and terms before approving any download.
+2. **Listen to a part.** Open Studio, move to the chorus and switch tracks at the same point. Use the eight-second loop to hear the difference. Try extracting backing vocals from the vocal track or strings from Other.
+3. **Choose what to keep.** Compare the result with the original. Add it, replace the source or discard the attempt. A new track starts muted. Raise it gradually and lower the source if the same part plays twice.
+4. **Build a set.** Add lyrics and chords, arrange the songs and set the backing and click for each one. On Windows, open LIVE when preparation is complete.
 
-Su Windows estrai tutto in una cartella nuova e scrivibile. Lascia intatta la versione che usi per i tuoi brani. Apri **VoiceFollowing.exe** accanto a **Programma**. Serve WebView2 Runtime. La beta Windows è priva di firma digitale. [Note e impronta SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/tag/win-v1.0.31-t9.6). I pesi di separazione si scaricano a parte dopo la conferma.
+## What you can do
 
-Per LIVE su Mac estrai lo ZIP con Utility Compressione. La firma è locale, senza notarizzazione. Se il sistema blocca l’app, annota l’avviso e lascia attive le protezioni. Sul web apri **linux.html**. Per entrambi estrai la demo, scegli **Apri LIVE** e indica l’intera cartella **Scaletta03**. Parti a volume basso.
+| Area | Controls and workflow |
+| --- | --- |
+| Songs | Import local audio, look up a title and performer, select a version, follow progress through separation, MP3 saving, validation and optional alignment. |
+| Studio | Audition from the waveform, loop a passage, filter one track or recalculate from the original mix. Compare and save the take you prefer. |
+| Instruments | Work with voice, drums, bass, guitar, piano and other sounds. Specialist profiles include backing vocals, strings, woodwinds, brass, percussion and individual drum parts. |
+| Lyrics and chords | Edit lines and instrumental breaks, place multiple chords on a word using `[Am][F]Tonight`, review suggested chords and correct timing by ear. Optional speech alignment needs its own model. |
+| Setlists | Order songs and choose backing and click settings per song. See the next song from the stage view. |
+| LIVE | Highlight the current line, adjust text size, pause, seek and mix channels. Check the automatic click through tempo changes. On supported Windows setups, turn off the backing and follow your singing with the microphone. |
+| Tools | Open contextual help with Ctrl+H, review activity, manage model downloads and move songs with audio archives on Windows. |
 
-## Se incontri un problema
+## Installation and differences
 
-[Apri una segnalazione pubblica](https://github.com/tnzxpool/VoiceFollowing-Testers/issues/new) indicando versione, dispositivo, sistema operativo, azione e risultato. Per problemi di sincronismo indica anche il secondo del brano e l’uscita audio. Ometti registrazioni, testi, indirizzi, dati personali e schermate con informazioni riservate.
+**Windows x64.** Extract the whole ZIP into a new writable folder. Keep `Programma` beside `VoiceFollowing.exe`. WebView2 is required. Start the executable and open `Manuale.html`. The package includes local Italian and English voice recognition. Keep your previous folder and export songs with audio before moving. Support is optional. Reminders after the first seven days do not lock features.
 
-[Versioni disponibili e impronte SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases)
+**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Read `STUDIO.txt` and open `VoiceFollowing.command`. Components are locally signed and have no Apple notarization. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
+
+**Linux x86_64.** The Studio archive targets Ubuntu 22.04 and 24.04. Install FFmpeg with ffprobe, extract the archive and run `bash VoiceFollowing.command`. Keep the terminal open while using the local interface.
+
+Mac and Linux Studio previews support the six-part Demucs workflow and compatible specialists. These previews omit microphone input, native PCM playback and Windows archive import. For stage use, see the separate players below. Prepare tracks ahead of time. A specialist can take longer than the recording, and a quiet instrument can remain in another channel.
+
+## Separate LIVE tools
+
+[Windows exporter](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/Esporta-LIVE-0.3.0-Windows-x64.zip) · [Universal Mac player](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-macOS-universal.zip) · [Linux web player](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-web-Linux.zip) · [iOS simulator for developers](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-iOS-Simulator.zip) · [Demo setlist](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/Scaletta03-demo.zip)
+
+## How StemBatch fits in
+
+VoiceFollowing uses **StemBatch**, an open-source Rust pipeline for audio jobs. It turns a request such as “find the choir in this vocal track” into a choice of compatible models, checks free memory and installed tools, then invokes a [local separation worker](https://github.com/tnzxpool/rust-stem-separator). The host supplies the player and mixer. Model weights have their own terms and are acquired separately.
+
+## Report a problem
+
+[Open an issue](https://github.com/tnzxpool/VoiceFollowing-Testers/issues/new) with your version, operating system, action and expected result. For timing issues, add the timestamp and audio output. Keep recordings, lyrics, account details and private screenshots off the public issue tracker.

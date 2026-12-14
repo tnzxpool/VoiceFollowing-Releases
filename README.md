@@ -8,16 +8,18 @@
 
 ## Downloads
 
+This repository hosts application downloads, release notes and issue reports. Developers can find the audio library and its [integration guide](https://github.com/tnzxpool/StemBatch/blob/main/docs/API.md) in the separate StemBatch repository.
+
 Choose **one** package for your computer. These are VoiceFollowing **1.1.0 RC2** preview builds. The checksums let you verify each archive before opening it.
 
 | Platform | Package | Archive | Checksum |
 | --- | --- | --- |
-| Windows x64 | Studio + LIVE | [Download 285.4 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip.sha256) |
-| Mac Intel | Studio | [Download 29.1 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip.sha256) |
-| Mac Apple Silicon | Studio | [Download 28.3 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip.sha256) |
-| Linux x86_64 | Studio | [Download 16.6 MB](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz.sha256) |
+| Windows x64 | Studio + LIVE | [Download 285.4 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip.sha256) |
+| Mac Intel | Studio | [Download 29.1 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip.sha256) |
+| Mac Apple Silicon | Studio | [Download 28.3 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip.sha256) |
+| Linux x86_64 | Studio | [Download 16.6 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz.sha256) |
 
-[All RC2 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/tag/v1.1.0-rc2) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Testers/releases)
+[All RC2 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc2) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
 
 The automatically generated GitHub source archives here contain documentation and pictures. Download the named application package above.
 
@@ -52,12 +54,12 @@ Mac and Linux Studio previews support the six-part Demucs workflow and compatibl
 
 ## Separate LIVE tools
 
-[Windows exporter](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/Esporta-LIVE-0.3.0-Windows-x64.zip) · [Universal Mac player](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-macOS-universal.zip) · [Linux web player](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-web-Linux.zip) · [iOS simulator for developers](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-iOS-Simulator.zip) · [Demo setlist](https://github.com/tnzxpool/VoiceFollowing-Testers/releases/download/live-v0.3.0/Scaletta03-demo.zip)
+[Windows exporter](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/live-v0.3.0/Esporta-LIVE-0.3.0-Windows-x64.zip) · [Universal Mac player](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-macOS-universal.zip) · [Linux web player](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-web-Linux.zip) · [iOS simulator for developers](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/live-v0.3.0/VoiceFollowing-LIVE-0.3.0-iOS-Simulator.zip) · [Demo setlist](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/live-v0.3.0/Scaletta03-demo.zip)
 
 ## How StemBatch fits in
 
-VoiceFollowing uses **StemBatch**, an open-source Rust pipeline for audio jobs. It turns a request such as “find the choir in this vocal track” into a choice of compatible models, checks free memory and installed tools, then invokes a [local separation worker](https://github.com/tnzxpool/rust-stem-separator). The host supplies the player and mixer. Model weights have their own terms and are acquired separately.
+VoiceFollowing uses [StemBatch](https://github.com/tnzxpool/StemBatch), an open-source Rust library for audio processing. It turns a request such as “find the choir in this vocal track” into a choice of compatible models, checks free memory and installed tools, then invokes a [local separation worker](https://github.com/tnzxpool/rust-stem-separator). The host supplies the player and mixer. Model weights have their own terms and are acquired separately.
 
 ## Report a problem
 
-[Open an issue](https://github.com/tnzxpool/VoiceFollowing-Testers/issues/new) with your version, operating system, action and expected result. For timing issues, add the timestamp and audio output. Keep recordings, lyrics, account details and private screenshots off the public issue tracker.
+[Open an issue](https://github.com/tnzxpool/VoiceFollowing-Releases/issues/new) with your version, operating system, action and expected result. For timing issues, add the timestamp and audio output. Keep recordings, lyrics, account details and private screenshots off the public issue tracker.

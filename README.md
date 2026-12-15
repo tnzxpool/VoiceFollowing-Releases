@@ -10,25 +10,27 @@
 
 This repository hosts application downloads, release notes and issue reports. Developers can find the audio library and its [integration guide](https://github.com/tnzxpool/StemBatch/blob/main/docs/API.md) in the separate StemBatch repository.
 
-Choose **one** package for your computer. These are VoiceFollowing **1.1.0 RC2** preview builds. The checksums let you verify each archive before opening it.
+Choose **one** package for your computer. These are VoiceFollowing **1.1.0 RC3** preview builds. The checksums let you verify each archive before opening it.
 
 | Platform | Package | Archive | Checksum |
 | --- | --- | --- |
-| Windows x64 | Studio + LIVE | [Download 285.4 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Windows-x64.zip.sha256) |
-| Mac Intel | Studio | [Download 29.1 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Intel.zip.sha256) |
-| Mac Apple Silicon | Studio | [Download 28.3 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-macOS-Silicon.zip.sha256) |
-| Linux x86_64 | Studio | [Download 16.6 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc2/VoiceFollowing-1.1.0-RC2-Linux-x86_64.tar.gz.sha256) |
+| Windows x64 | Studio + LIVE | [Download 295.7 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Windows-x64.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Windows-x64.zip.sha256) |
+| Mac Intel | Studio + .vfset | [Download 32.9 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Intel.zip.sha256) |
+| Mac Apple Silicon | Studio + .vfset | [Download 32.0 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Silicon.zip.sha256) |
+| Linux x86_64 | Studio + .vfset | [Download 21.4 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Linux-x86_64.tar.gz.sha256) |
 
-[All RC2 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc2) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
+[All RC3 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
 
 The automatically generated GitHub source archives here contain documentation and pictures. Download the named application package above.
 
 ## Your first rehearsal
 
+Open Manuale.html for a quick guide in 30 languages. To try the player before importing your own music, open Quattro-accordi.vfset from Setlists. Windows and Linux now show completed blocks for supported specialist models. After two blocks, the time estimate covers the remaining separation work. Encoding and validation follow.
+
 1. **Bring in a recording.** Choose an MP3 you have permission to use. Start with a short song. Review the model source, size and terms before approving any download.
 2. **Listen to a part.** Open Studio, move to the chorus and switch tracks at the same point. Use the eight-second loop to hear the difference. Try extracting backing vocals from the vocal track or strings from Other.
-3. **Choose what to keep.** Compare the result with the original. Add it, replace the source or discard the attempt. A new track starts muted. Raise it gradually and lower the source if the same part plays twice.
-4. **Build a set.** Add lyrics and chords, arrange the songs and set the backing and click for each one. On Windows, open LIVE when preparation is complete.
+3. **Hear the result.** A new instrument joins the song and LIVE mixer automatically at zero volume. Use the play control on its row to audition it. Raise its level in LIVE and reduce the source if the same part plays twice. Compare existing parts before replacing them. On Mac, mixed results require confirmation.
+4. **Build a set.** Add lyrics and chords, arrange the songs and set the backing and click for each one. Open LIVE when preparation is complete.
 
 ## What you can do
 
@@ -46,11 +48,11 @@ The automatically generated GitHub source archives here contain documentation an
 
 **Windows x64.** Extract the whole ZIP into a new writable folder. Keep `Programma` beside `VoiceFollowing.exe`. WebView2 is required. Start the executable and open `Manuale.html`. The package includes local Italian and English voice recognition. Keep your previous folder and export songs with audio before moving. Support is optional. Reminders after the first seven days do not lock features.
 
-**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Read `STUDIO.txt` and open `VoiceFollowing.command`. Components are locally signed and have no Apple notarization. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
+**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Read `STUDIO.txt` and open `VoiceFollowing.command`. RC3 updates the interface and guide while keeping the RC2 native components. We have not tested this interface on Mac hardware. Keep the page open during extraction. The older engine reports elapsed time without a block count. Components are locally signed and have no Apple notarization. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
 
-**Linux x86_64.** The Studio archive targets Ubuntu 22.04 and 24.04. Install FFmpeg with ffprobe, extract the archive and run `bash VoiceFollowing.command`. Keep the terminal open while using the local interface.
+**Linux x86_64.** The RC3 archive targets Ubuntu 24.04. For Ubuntu 22.04 use [RC2](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc2). Install FFmpeg with ffprobe, extract the archive and run `bash VoiceFollowing.command`. Keep the terminal open while using the local interface.
 
-Mac and Linux Studio previews support the six-part Demucs workflow and compatible specialists. These previews omit microphone input, native PCM playback and Windows archive import. For stage use, see the separate players below. Prepare tracks ahead of time. A specialist can take longer than the recording, and a quiet instrument can remain in another channel.
+Mac and Linux Studio previews support the six-part Demucs workflow and compatible specialists. These previews omit microphone input, native PCM playback and Windows archive import. For a rehearsal, open a compatible .vfset with audio directly from Setlists. The standalone players below remain available. Local Whisper transcription requires Windows. Prepare tracks ahead of time. A specialist can take longer than the recording, and a quiet instrument can remain in another channel.
 
 ## Separate LIVE tools
 

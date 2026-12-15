@@ -14,12 +14,12 @@ Choose **one** package for your computer. These are VoiceFollowing **1.1.0 RC3**
 
 | Platform | Package | Archive | Checksum |
 | --- | --- | --- |
-| Windows x64 | Studio + LIVE | [Download 295.7 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Windows-x64.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Windows-x64.zip.sha256) |
-| Mac Intel | Studio + .vfset | [Download 32.9 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Intel.zip.sha256) |
-| Mac Apple Silicon | Studio + .vfset | [Download 32.0 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-macOS-Silicon.zip.sha256) |
-| Linux x86_64 | Studio + .vfset | [Download 21.4 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3/VoiceFollowing-1.1.0-RC3-Linux-x86_64.tar.gz.sha256) |
+| Windows x64 | Studio + LIVE | [Download 295.7 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-Windows-x64-r1.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-Windows-x64-r1.zip.sha256) |
+| Mac Intel | Studio + .vfset | [Download 32.9 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-macOS-Intel.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-macOS-Intel.zip.sha256) |
+| Mac Apple Silicon | Studio + .vfset | [Download 32.0 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-macOS-Silicon.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-macOS-Silicon.zip.sha256) |
+| Linux x86_64 | Studio + .vfset | [Download 21.4 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-Linux-x86_64.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r1/VoiceFollowing-1.1.0-RC3-Linux-x86_64.tar.gz.sha256) |
 
-[All RC3 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
+[RC3 revision 1 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r1) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
 
 The automatically generated GitHub source archives here contain documentation and pictures. Download the named application package above.
 

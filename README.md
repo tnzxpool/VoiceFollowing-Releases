@@ -6,20 +6,22 @@
 
 *The guide vocal is muted. Drums, bass, guitar, piano and the remaining instruments stay in the mix. The screen uses demo material.*
 
+**VoiceFollowing by Daniele Nencini · HTNZ Lab** is free to use, with no registration or activation. [Application source](https://github.com/tnzxpool/VoiceFollowing-Community) · [GPLv3 and component terms](https://github.com/tnzxpool/VoiceFollowing-Community/blob/main/NOTICE.txt) · [Support the project](https://htnzlab.it/prodotti/voicefollowing/index.html#sostieni)
+
 ## Downloads
 
 This repository hosts application downloads, release notes and issue reports. Developers can find the audio library and its [integration guide](https://github.com/tnzxpool/StemBatch/blob/main/docs/API.md) in the separate StemBatch repository.
 
-Choose **one** package for your computer. These are VoiceFollowing **1.1.0 RC3** preview builds. The checksums let you verify each archive before opening it.
+Choose **one** package for your computer. Download VoiceFollowing **1.1.0 RC3 revision 7**. The checksums let you verify each archive before opening it.
 
 | Platform | Package | Archive | Checksum |
 | --- | --- | --- |
-| Windows x64 | Studio + LIVE | [Download 295.7 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-Windows-x64-r1.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-Windows-x64-r1.zip.sha256) |
-| Mac Intel | Studio + .vfset | [Download 34.9 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-macOS-Intel-r4.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-macOS-Intel-r4.zip.sha256) |
-| Mac Apple Silicon | Studio + .vfset | [Download 33.9 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r4.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r4.zip.sha256) |
-| Linux x86_64 | Studio + .vfset | [Download 22.1 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r4.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r4/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r4.tar.gz.sha256) |
+| Windows x64 | Studio + LIVE | [Download 287.0 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-Windows-x64-r7.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-Windows-x64-r7.zip.sha256) |
+| Mac Intel | Studio + LIVE | [Download 132.2 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-macOS-Intel-r7.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-macOS-Intel-r7.zip.sha256) |
+| Mac Apple Silicon | Studio + LIVE | [Download 131.1 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r7.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r7.zip.sha256) |
+| Linux x86_64 | Studio + LIVE | [Download 120.5 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r7.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r7/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r7.tar.gz.sha256) |
 
-[RC3 revision 4 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r4) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
+[RC3 revision 7 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r7) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
 
 The automatically generated GitHub source archives here contain documentation and pictures. Download the named application package above.
 
@@ -41,18 +43,18 @@ Open Manuale.html for a quick guide in 30 languages. To try the player before im
 | Instruments | Work with voice, drums, bass, guitar, piano and other sounds. Specialist profiles include backing vocals, strings, woodwinds, brass, percussion and individual drum parts. |
 | Lyrics and chords | Edit lines and instrumental breaks, place multiple chords on a word using `[Am][F]Tonight`, review suggested chords and correct timing by ear. Optional speech alignment needs its own model. |
 | Setlists | Order songs and choose backing and click settings per song. See the next song from the stage view. |
-| LIVE | Highlight the current line, adjust text size, pause, seek and mix channels. Check the automatic click through tempo changes. On supported Windows setups, turn off the backing and follow your singing with the microphone. |
+| LIVE | Highlight the current line, adjust text size, pause, seek and mix channels. Check the automatic click through tempo changes. Turn off the backing and use the microphone to follow the words in Italian or English. |
 | Tools | Open contextual help with Ctrl+H, review activity, manage model downloads and move songs with audio archives on Windows, macOS and Linux. |
 
 ## Installation and differences
 
-**Windows x64.** Extract the whole ZIP into a new writable folder. Keep `Programma` beside `VoiceFollowing.exe`. WebView2 is required. Start the executable and open `Manuale.html`. The package includes local Italian and English voice recognition. Keep your previous folder and export songs with audio before moving. Support is optional. Reminders after the first seven days do not lock features.
+**Windows x64.** Extract the whole ZIP into a new writable folder. Keep `Programma` beside `VoiceFollowing.exe`. WebView2 is required. Start the executable and open `Manuale.html`. The package includes local Italian and English voice recognition. Keep your previous folder and export songs with audio before moving. Windows binaries are unsigned.
 
-**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Read `STUDIO.txt` and open `VoiceFollowing.command`. RC3 revision 4 includes CREMA chord recognition and local transcription in Italian and English. Choose Transcribe vocals in Songs and approve the Whisper Base download (about 60 MB). Save edited lyrics to realign the words. The audio stays on your computer. The Mac binaries are signed locally and have not been notarized by Apple. Keep the page open during extraction. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
+**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Read `STUDIO.txt` and open `VoiceFollowing.command`. RC3 revision 7 includes CREMA chord recognition and local transcription in Italian and English. Choose Transcribe vocals in Songs and approve the Whisper Base download (about 60 MB). Save edited lyrics to realign the words. The audio stays on your computer. The Mac binaries are signed locally and have not been notarized by Apple. Keep the page open during extraction. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
 
 **Linux x86_64.** The RC3 archive targets Ubuntu 24.04. For Ubuntu 22.04 use [RC2](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc2). Install FFmpeg with ffprobe, extract the archive and run `bash VoiceFollowing.command`. Keep the terminal open while using the local interface.
 
-Mac and Linux include local Whisper Base lyrics and CREMA chord recognition. Studio previews support the six-part Demucs workflow and compatible specialists. Use the library import action to keep songs and setlists on this computer. The remove control lets you delete a track while keeping the original mix. The previews omit microphone input and native PCM playback. For a rehearsal, open a compatible .vfset with audio directly from Setlists. The standalone players below remain available. Prepare tracks ahead of time. A specialist can take longer than the recording, and a quiet instrument can remain in another channel.
+Mac and Linux include local Whisper Base lyrics and CREMA chord recognition. Studio previews support the six-part Demucs workflow and compatible specialists. Use the library import action to keep songs and setlists on this computer. The remove control lets you delete a track while keeping the original mix. Microphone following uses the local browser permission and bundled Italian and English models. Supported MP3 stems can use native PCM playback. Rehearse with your own microphone before using it on stage. For a rehearsal, open a compatible .vfset with audio directly from Setlists. The standalone players below remain available. Prepare tracks ahead of time. A specialist can take longer than the recording, and a quiet instrument can remain in another channel.
 
 ## Separate LIVE tools
 
@@ -60,7 +62,7 @@ Mac and Linux include local Whisper Base lyrics and CREMA chord recognition. Stu
 
 ## How StemBatch fits in
 
-VoiceFollowing uses [StemBatch](https://github.com/tnzxpool/StemBatch), an open-source Rust library for audio processing. It turns a request such as “find the choir in this vocal track” into a choice of compatible models, checks free memory and installed tools, then invokes a [local separation worker](https://github.com/tnzxpool/rust-stem-separator). The host supplies the player and mixer. Model weights have their own terms and are acquired separately.
+VoiceFollowing uses [StemBatch](https://github.com/tnzxpool/StemBatch), an open-source Rust library for audio processing. It turns a request such as “find the choir in this vocal track” into a choice of compatible models, checks free memory and installed tools, then invokes a [local separation worker](https://github.com/tnzxpool/rust-stem-separator). The host supplies the player and mixer. Separation model weights have their own terms and are acquired separately.
 
 ## Report a problem
 

@@ -1,7 +1,9 @@
 # VoiceFollowing
 
+**RC3 r9** · [Download](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r9) · Automatic LRCLIB lookup is on by default and can be disabled. Align chords with vocals and save double time per song. Export your setlist before upgrading.
+
 > [!WARNING]
-> **Mac r8 startup issue** — No .app icon is included and the first audio tools download may fail. Try r9 for [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test1.zip) or [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test1.zip). Locally signed, not notarized by Apple.
+> **Mac r8 startup issue** — No .app icon is included and the first audio tools download may fail. Try r9 for [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test2.zip) or [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test2.zip). Locally signed, not notarized by Apple.
 
 **Bring your band into the rehearsal room.** Start with a song, turn down the part you want to play and keep the rest of the arrangement. On stage, follow the lyrics, see what comes next and reach the mixer without leaving the song.
 
@@ -13,9 +15,7 @@
 
 ## Downloads
 
-**Intel and Apple Silicon Macs · RC3 r8** — Extract the entire ZIP with Archive Utility into a writable folder. There is no `.app` in r8. Double-click **VoiceFollowing.command** and keep Terminal open while using Studio in your browser. No typing is required. If FFmpeg or FFprobe is missing, the launcher may stop before downloading the tools.
-
-**r9 test 1 · macOS 13.4 or later** — [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test1.zip) · [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test1.zip). Check About This Mac to choose the right build and open VoiceFollowing.app from Finder. [Test instructions and limitations](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r9-test1).
+**r9 test 2 · macOS 13.4 or later** — [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test2.zip) · [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test2.zip). Check About This Mac to choose the right build and open VoiceFollowing.app from Finder. [Test instructions and limitations](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r9).
 
 **Security** — Mac packages are locally signed and have not been notarized by Apple. Gatekeeper may block them. If macOS reports damage or malware, stop and leave security protections enabled.
 
@@ -23,16 +23,16 @@
 
 This repository hosts application downloads, release notes and issue reports. Developers can find the audio library and its [integration guide](https://github.com/tnzxpool/StemBatch/blob/main/docs/API.md) in the separate StemBatch repository.
 
-Choose **one** package for your computer. Download VoiceFollowing **1.1.0 RC3 revision 8**. The checksums let you verify each archive before opening it.
+Choose **one** package for your computer. Download VoiceFollowing **1.1.0 RC3 revision 9**. The checksums let you verify each archive before opening it.
 
 | Platform | Package | Archive | Checksum |
 | --- | --- | --- |
-| Windows x64 | Studio + LIVE | [Download 287.0 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-Windows-x64-r8.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-Windows-x64-r8.zip.sha256) |
-| Mac Intel | Studio + LIVE | [Download 132.2 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-macOS-Intel-r8.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-macOS-Intel-r8.zip.sha256) |
-| Mac Apple Silicon | Studio + LIVE | [Download 131.1 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r8.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r8.zip.sha256) |
-| Linux x86_64 | Studio + LIVE | [Download 120.5 MB](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r8.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r8/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r8.tar.gz.sha256) |
+| Windows x64 | Studio + LIVE | [Download](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-Windows-x64-r9.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-Windows-x64-r9.zip.sha256) |
+| Mac Intel | Test 2 · Studio + LIVE | [Download](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test2.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test2.zip.sha256) |
+| Mac Apple Silicon | Test 2 · Studio + LIVE | [Download](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test2.zip) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test2.zip.sha256) |
+| Linux x86_64 | Studio + LIVE | [Download](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r9.tar.gz) | [SHA-256](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9/VoiceFollowing-1.1.0-RC3-Linux-x86_64-r9.tar.gz.sha256) |
 
-[RC3 revision 8 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r8) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
+[RC3 revision 9 files and release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r9) · [Earlier builds and separate LIVE players](https://github.com/tnzxpool/VoiceFollowing-Releases/releases)
 
 The automatically generated GitHub source archives here contain documentation and pictures. Download the named application package above.
 
@@ -61,7 +61,7 @@ Open Manuale.html for a quick guide in 30 languages. To try the player before im
 
 **Windows x64.** Extract the whole ZIP into a new writable folder. Keep `Programma` beside `VoiceFollowing.exe`. WebView2 is required. Start the executable and open `Manuale.html`. The package includes local Italian and English voice recognition. Keep your previous folder and export songs with audio before moving. Windows binaries are unsigned.
 
-**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Read `STUDIO.txt` and open `VoiceFollowing.command`. RC3 revision 8 includes CREMA chord recognition and local transcription in Italian and English. Choose Transcribe vocals in Songs and approve the Whisper Base download (about 60 MB). Save edited lyrics to realign the words. The audio stays on your computer. The Mac binaries are signed locally and have not been notarized by Apple. Keep the page open during extraction. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
+**Mac Intel or Apple Silicon.** Choose your processor and use Archive Utility. We recommend macOS 13.4 or newer for the bundled ONNX Runtime. Open `VoiceFollowing.app` from Finder. RC3 revision 9 includes CREMA chord recognition and local transcription in Italian and English. Choose Transcribe vocals in Songs and approve the Whisper Base download (about 60 MB). Save edited lyrics to realign the words. The audio stays on your computer. The Mac binaries are signed locally and have not been notarized by Apple. Keep the page open during extraction. If the system reports a security problem, stop and keep protections enabled. The launcher can offer FFmpeg and ffprobe if missing.
 
 **Linux x86_64.** The RC3 archive targets Ubuntu 24.04. For Ubuntu 22.04 use [RC2](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc2). Install FFmpeg with ffprobe, extract the archive and run `bash VoiceFollowing.command`. Keep the terminal open while using the local interface.
 

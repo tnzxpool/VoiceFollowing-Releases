@@ -1,5 +1,8 @@
 # VoiceFollowing
 
+> [!WARNING]
+> **Mac r8 startup issue** — No .app icon is included and the first audio tools download may fail. Try r9 for [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test1.zip) or [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test1.zip). Locally signed, not notarized by Apple.
+
 **Bring your band into the rehearsal room.** Start with a song, turn down the part you want to play and keep the rest of the arrangement. On stage, follow the lyrics, see what comes next and reach the mixer without leaving the song.
 
 ![VoiceFollowing LIVE showing the active lyric, the setlist and a six-channel rehearsal mix](docs/live.png)
@@ -12,7 +15,7 @@
 
 **Intel and Apple Silicon Macs · RC3 r8** — Extract the entire ZIP with Archive Utility into a writable folder. There is no `.app` in r8. Double-click **VoiceFollowing.command** and keep Terminal open while using Studio in your browser. No typing is required. If FFmpeg or FFprobe is missing, the launcher may stop before downloading the tools.
 
-**Intel Macs only, macOS 13.4 or later** — [Download r9 test 1](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test1.zip) to open **VoiceFollowing.app** from Finder without Terminal. On Apple Silicon, use the dedicated r8 package. [Test instructions and limitations](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r9-test1).
+**r9 test 1 · macOS 13.4 or later** — [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Silicon-r9-test1.zip) · [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc3-r9-test1/VoiceFollowing-1.1.0-RC3-macOS-Intel-r9-test1.zip). Check About This Mac to choose the right build and open VoiceFollowing.app from Finder. [Test instructions and limitations](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc3-r9-test1).
 
 **Security** — Mac packages are locally signed and have not been notarized by Apple. Gatekeeper may block them. If macOS reports damage or malware, stop and leave security protections enabled.
 

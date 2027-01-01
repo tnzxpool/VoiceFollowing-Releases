@@ -47,8 +47,8 @@ The automatically generated GitHub source archives here contain documentation an
 Open Manuale.html for a quick guide in 30 languages. To try the player before importing your own music, open Quattro-accordi.vfset from Setlists. Windows, macOS and Linux show completed blocks for supported specialist models. After two blocks, the time estimate covers the remaining separation work. Encoding and validation follow.
 
 1. **Bring in a recording.** Choose an MP3 you have permission to use. Start with a short song. Review the model source, size and terms before approving any download.
-2. **Listen to a part.** Open Studio, move to the chorus and switch tracks at the same point. Use the eight-second loop to hear the difference. Try extracting backing vocals from the vocal track or strings from Other.
-3. **Hear the result.** A new instrument joins the song and LIVE mixer automatically at zero volume. Use the play control on its row to audition it. Raise its level in LIVE and reduce the source if the same part plays twice. Compare existing parts before replacing them. On Mac, mixed results require confirmation.
+2. **Listen to a part.** In Songs, open the editor on a track, move to the chorus and compare takes at the same point. Use the eight-second loop to hear the difference. Try extracting backing vocals from the vocal track or strings from Other.
+3. **Hear the result.** Audition a take before choosing Add or Replace. Adding an instrument leaves the source track intact. Check both levels in the LIVE mixer so the same part does not play twice. Replacing an existing part asks for confirmation.
 4. **Build a set.** Add lyrics and chords, arrange the songs and set the backing and click for each one. Open LIVE when preparation is complete.
 
 ## What you can do

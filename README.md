@@ -12,6 +12,9 @@
 
 ## New in RC4
 
+- The language picker opens before Songs. The app remembers your choice. Edit lyrics and chords on the white sheet and check the light-blue preview alongside it.
+- Try **accordion, harmonica, organ or synthesizer** individually. The download panel now distinguishes network, file verification and installation errors.
+
 - In **Songs**, select an instrument and compare takes at the same point on the waveform. Listening to what remains in **Other** is a temporary preview.
 - In the tempo panel, **A** follows detected beats with a click. **B** prepares the backing track and individual stems at a fixed BPM. Check entrances, lyrics and chords before playing live.
 - The compact **LIVE** setlist lets you select a song by title. Lyrics and chords have their own reading area.
@@ -24,6 +27,8 @@
 **RC4 test 1 · macOS 13.4 or later** — [Apple Silicon](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc4/VoiceFollowing-1.1.0-RC4-macOS-Silicon-test1.zip) · [Intel](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/download/v1.1.0-rc4/VoiceFollowing-1.1.0-RC4-macOS-Intel-test1.zip). Check About This Mac to choose the right build and open VoiceFollowing.app from Finder. [Test instructions and limitations](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc4).
 
 **Security** — Mac packages are locally signed and have not been notarized by Apple. Gatekeeper may block them. If macOS reports damage or malware, stop and leave security protections enabled.
+
+**Testing on a Mac?** [Send a short written report](https://github.com/tnzxpool/VoiceFollowing-Releases/issues/new?template=mac-rc4.md). Give your chip, macOS version, what worked and any error. No screenshot is needed. The [release notes](https://github.com/tnzxpool/VoiceFollowing-Releases/releases/tag/v1.1.0-rc4) include an eight-second demo test.
 
 [Changelog](CHANGELOG.md)
 

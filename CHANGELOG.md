@@ -2,6 +2,7 @@
 
 ## 1.1.0 RC4 · 1 gennaio 2027
 
+- Al primo avvio si sceglie la lingua prima di entrare in Brani. Testo e accordi ha un foglio bianco e un’anteprima azzurra.
 - Brani ed editor con selezione evidenziata, forme d’onda per strumento, prove e ascolto del residuo senza modificare il mix.
 - Scalette e LIVE con titoli selezionabili e leggio separato. Comandi per testo e accordi raggruppati.
 - A segue il tempo rilevato. B prepara una base a tempo fisso e conserva la corrispondenza tra tracce e parole.
